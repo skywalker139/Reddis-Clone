@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -DNDEBUG CMakeFiles/benchmark.dir/benchmark/bench.cpp.o -o benchmark/benchmark

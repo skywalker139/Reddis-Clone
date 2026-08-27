@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -DNDEBUG CMakeFiles/monitor.dir/monitor/monitor.cpp.o -o monitor/monitor  -lcurses /usr/lib/x86_64-linux-gnu/libform.so

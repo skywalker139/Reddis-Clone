@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/Config.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/Config.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/Config.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/Config.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/Handler.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/Handler.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/Handler.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/Handler.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/KvStoreHandler.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/KvStoreHandler.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/KvStoreHandler.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/KvStoreHandler.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/ListStoreHandler.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/ListStoreHandler.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/ListStoreHandler.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/ListStoreHandler.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/RdbReader.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/RdbReader.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/RdbReader.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/RdbReader.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/RdbWriter.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/RdbWriter.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/RdbWriter.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/RdbWriter.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/Server.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/Server.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/Server.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/Server.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++ -DMINIREDIS_VERSION=\\\"1.0.0\\\" -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/mini-redis.dir/src/main.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/src/main.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/src/main.cpp",
+  "output": "CMakeFiles/mini-redis.dir/src/main.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++  -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/benchmark/bench.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/benchmark/bench.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/benchmark/bench.cpp",
+  "output": "CMakeFiles/benchmark.dir/benchmark/bench.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/aksha/Reddis-Clone/build",
+  "command": "/usr/bin/c++  -I/mnt/c/Users/aksha/Reddis-Clone/include -O2 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/monitor.dir/monitor/monitor.cpp.o -c /mnt/c/Users/aksha/Reddis-Clone/monitor/monitor.cpp",
+  "file": "/mnt/c/Users/aksha/Reddis-Clone/monitor/monitor.cpp",
+  "output": "CMakeFiles/monitor.dir/monitor/monitor.cpp.o"
+}
+]

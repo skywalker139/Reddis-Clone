@@ -1,0 +1,5 @@
+/mnt/c/Users/aksha/Reddis-Clone/build/CMakeFiles/mini-redis.dir
+/mnt/c/Users/aksha/Reddis-Clone/build/CMakeFiles/benchmark.dir
+/mnt/c/Users/aksha/Reddis-Clone/build/CMakeFiles/monitor.dir
+/mnt/c/Users/aksha/Reddis-Clone/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/aksha/Reddis-Clone/build/CMakeFiles/rebuild_cache.dir
